@@ -709,6 +709,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/code-frame@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/code-frame@npm:8.1.5"
+  dependencies:
+    "@babel/helper-validator-identifier": "npm:^8.1.5"
+    js-tokens: "npm:^10.0.0"
+  checksum: 10/2e76fc652e21840acf7f2a3a6af3884809967f833a4177137eda9ab8b8eb51c812dfb1b811e30f3e2c2d87598da916933b5fb6a0a79f9761f4b53270125c0f4b
+  languageName: node
+  linkType: hard
+
 "@babel/compat-data@npm:^7.20.5":
   version: 7.21.0
   resolution: "@babel/compat-data@npm:7.21.0"
@@ -734,6 +744,13 @@ __metadata:
   version: 7.27.5
   resolution: "@babel/compat-data@npm:7.27.5"
   checksum: 10/04c343b8a25955bbbe1569564c63ac481a74710eb2e7989b97bd10baf2f0f3b1aa1b6c6122749806e92d70cfc22c10c757ff62336eb10a28ea98ab2b82bc0c2c
+  languageName: node
+  linkType: hard
+
+"@babel/compat-data@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/compat-data@npm:8.1.5"
+  checksum: 10/871a4880893d68290e51b0b870cabdc8264422b521a50afd9f86ca990f82a0ad64eddd2d78f63931f269b94c4a20d8f7bddf0cb7362788d8846ea63f73596e3a
   languageName: node
   linkType: hard
 
@@ -869,6 +886,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/generator@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/generator@npm:8.1.5"
+  dependencies:
+    "@babel/parser": "npm:^8.1.5"
+    "@babel/types": "npm:^8.1.5"
+    "@jridgewell/gen-mapping": "npm:0.4.0-beta.0"
+    "@jridgewell/trace-mapping": "npm:^0.3.31"
+    "@types/jsesc": "npm:^2.5.0"
+    jsesc: "npm:^3.0.2"
+  checksum: 10/3580ceb8b3cf6460911005104ca0eb39294a5c34c0452ceb1d2733f8806901285b661a43ef4b9fbe920765553470aefee9b83018594c5abaa839ea7448125057
+  languageName: node
+  linkType: hard
+
 "@babel/helper-annotate-as-pure@npm:^7.18.6":
   version: 7.18.6
   resolution: "@babel/helper-annotate-as-pure@npm:7.18.6"
@@ -884,6 +915,15 @@ __metadata:
   dependencies:
     "@babel/types": "npm:^7.25.9"
   checksum: 10/41edda10df1ae106a9b4fe617bf7c6df77db992992afd46192534f5cff29f9e49a303231733782dd65c5f9409714a529f215325569f14282046e9d3b7a1ffb6c
+  languageName: node
+  linkType: hard
+
+"@babel/helper-annotate-as-pure@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-annotate-as-pure@npm:8.1.5"
+  dependencies:
+    "@babel/types": "npm:^8.1.5"
+  checksum: 10/a60f739528446c730f60af048a1c602675dcfab1ecc106444ec6d45197a8fa387272f95abcc61bf515110194a5828f1c9f9ca55571cb030ddd4f7b0b9911d2fd
   languageName: node
   linkType: hard
 
@@ -941,6 +981,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-compilation-targets@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-compilation-targets@npm:8.1.5"
+  dependencies:
+    "@babel/compat-data": "npm:^8.1.5"
+    "@babel/helper-validator-option": "npm:^8.1.5"
+    browserslist: "npm:^4.24.0"
+    flru: "npm:1.0.2"
+    verkit: "npm:^0.5.0"
+  checksum: 10/4da42b1ec2b7e9321f33c6906d4df745e52064b91a63e9ba0cda40be1e8e51aa0a2401e56e9dded07f7bb11ad8910ee7677a04cd9771d6fb9f0fd7ee2ec68ee8
+  languageName: node
+  linkType: hard
+
 "@babel/helper-create-class-features-plugin@npm:^7.18.6":
   version: 7.21.0
   resolution: "@babel/helper-create-class-features-plugin@npm:7.21.0"
@@ -976,6 +1029,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-create-class-features-plugin@npm:^8.1.5, @babel/helper-create-class-features-plugin@npm:^8.1.6":
+  version: 8.1.6
+  resolution: "@babel/helper-create-class-features-plugin@npm:8.1.6"
+  dependencies:
+    "@babel/helper-annotate-as-pure": "npm:^8.1.5"
+    "@babel/helper-member-expression-to-functions": "npm:^8.1.6"
+    "@babel/helper-optimise-call-expression": "npm:^8.1.5"
+    "@babel/helper-replace-supers": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+    "@babel/traverse": "npm:^8.1.6"
+    verkit: "npm:^0.5.0"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/312a5a528d6b0a948453536e30d1253c68eb0e04d40868ed2d1449b66e454b64bcefd5fd822837ee19c84e3f26611f5811da7179893893553dddc70a80401afa
+  languageName: node
+  linkType: hard
+
 "@babel/helper-create-regexp-features-plugin@npm:^7.18.6":
   version: 7.21.0
   resolution: "@babel/helper-create-regexp-features-plugin@npm:7.21.0"
@@ -998,6 +1068,19 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0
   checksum: 10/e5734deb62732264211df79f37943d83641f2f8fea72a1e8cf14b358622b88f5e8be3122f706cfa0cf5880000a8382b1fff23519bfd075c8ce17d03c11982e4b
+  languageName: node
+  linkType: hard
+
+"@babel/helper-create-regexp-features-plugin@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-create-regexp-features-plugin@npm:8.1.5"
+  dependencies:
+    "@babel/helper-annotate-as-pure": "npm:^8.1.5"
+    regexpu-core: "npm:^6.5.4"
+    verkit: "npm:^0.5.0"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/edc549e6cebc1fee00332bde729a21628b4fb96b53cbd2c15db491e75c868d7501615646f51a454e9ddb06aaf499ef96db0a68d5325b7805813f76f1ca8f430c
   languageName: node
   linkType: hard
 
@@ -1065,6 +1148,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-globals@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-globals@npm:8.1.5"
+  checksum: 10/b99818f650b8f060d88732dc948c047bed98f27f7f17c30e143aa0b9be67a5410ec54a5c24854209765433c21b79c0496ef7c6a2d721d08ab86ef046b06ad311
+  languageName: node
+  linkType: hard
+
 "@babel/helper-hoist-variables@npm:^7.22.5":
   version: 7.22.5
   resolution: "@babel/helper-hoist-variables@npm:7.22.5"
@@ -1090,6 +1180,17 @@ __metadata:
     "@babel/traverse": "npm:^7.25.9"
     "@babel/types": "npm:^7.25.9"
   checksum: 10/ef8cc1c1e600b012b312315f843226545a1a89f25d2f474ce2503fd939ca3f8585180f291a3a13efc56cf13eddc1d41a3a040eae9a521838fd59a6d04cc82490
+  languageName: node
+  linkType: hard
+
+"@babel/helper-member-expression-to-functions@npm:^8.1.5, @babel/helper-member-expression-to-functions@npm:^8.1.6":
+  version: 8.1.6
+  resolution: "@babel/helper-member-expression-to-functions@npm:8.1.6"
+  dependencies:
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+    "@babel/traverse": "npm:^8.1.6"
+    "@babel/types": "npm:^8.1.6"
+  checksum: 10/bdbd3360f339b92d1538a02fe5bb3e73110d1090b827639928a5ec8b5216a0f350a6e538a3d0c2e401cae132819c7d9bcbc1292fe06c151fb9ffcc50de896705
   languageName: node
   linkType: hard
 
@@ -1119,6 +1220,16 @@ __metadata:
     "@babel/traverse": "npm:^7.27.1"
     "@babel/types": "npm:^7.27.1"
   checksum: 10/58e792ea5d4ae71676e0d03d9fef33e886a09602addc3bd01388a98d87df9fcfd192968feb40ac4aedb7e287ec3d0c17b33e3ecefe002592041a91d8a1998a8d
+  languageName: node
+  linkType: hard
+
+"@babel/helper-module-imports@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-module-imports@npm:8.1.5"
+  dependencies:
+    "@babel/traverse": "npm:^8.1.5"
+    "@babel/types": "npm:^8.1.5"
+  checksum: 10/dc903fc92aa1c032478b2e18d695a8d5af23f8fba148d52e63e87c4e55f40a133e6062dfd94ab1d2ca1d99656f38cd02b23733ae23294fff615d6fa5a219f352
   languageName: node
   linkType: hard
 
@@ -1164,6 +1275,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-module-transforms@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-module-transforms@npm:8.1.5"
+  dependencies:
+    "@babel/helper-module-imports": "npm:^8.1.5"
+    "@babel/helper-validator-identifier": "npm:^8.1.5"
+    "@babel/traverse": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/fd96ef5326325a195909f9118ffbe7ef1236b8fe50d4d29fcdf6fac0320140048daa85e63bb41c36310e878b0039805632d121f28678fbe0d45570d9c8eba954
+  languageName: node
+  linkType: hard
+
 "@babel/helper-optimise-call-expression@npm:^7.18.6":
   version: 7.18.6
   resolution: "@babel/helper-optimise-call-expression@npm:7.18.6"
@@ -1179,6 +1303,15 @@ __metadata:
   dependencies:
     "@babel/types": "npm:^7.25.9"
   checksum: 10/f09d0ad60c0715b9a60c31841b3246b47d67650c512ce85bbe24a3124f1a4d66377df793af393273bc6e1015b0a9c799626c48e53747581c1582b99167cc65dc
+  languageName: node
+  linkType: hard
+
+"@babel/helper-optimise-call-expression@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-optimise-call-expression@npm:8.1.5"
+  dependencies:
+    "@babel/types": "npm:^8.1.5"
+  checksum: 10/69273c990624e616e79ec1ffb0039b0ddb2b7a67ae82bcb746e7d7f8c9b8846cc6163f8d0b463c7c66ec8be1ac651aec4e1c26943c756486ba1ec7fbfc53ac12
   languageName: node
   linkType: hard
 
@@ -1210,6 +1343,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-plugin-utils@npm:^8.0.1, @babel/helper-plugin-utils@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-plugin-utils@npm:8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/5761d0b6fd75e385ceb79d074839a595774bb7ae3b9e4347a68ba70cc7271f11694c14ac8b6cb8b515a1a06bfab883ec4dfc45966632f5202c29ccfc736b2ab8
+  languageName: node
+  linkType: hard
+
 "@babel/helper-remap-async-to-generator@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/helper-remap-async-to-generator@npm:7.25.9"
@@ -1220,6 +1362,19 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0
   checksum: 10/ea37ad9f8f7bcc27c109963b8ebb9d22bac7a5db2a51de199cb560e251d5593fe721e46aab2ca7d3e7a24b0aa4aff0eaf9c7307af9c2fd3a1d84268579073052
+  languageName: node
+  linkType: hard
+
+"@babel/helper-remap-async-to-generator@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-remap-async-to-generator@npm:8.1.5"
+  dependencies:
+    "@babel/helper-annotate-as-pure": "npm:^8.1.5"
+    "@babel/helper-wrap-function": "npm:^8.1.5"
+    "@babel/traverse": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/5ebf99af841a5ccac29163be24a84862875d4a1b6049b5aa9adb2698d6dbfcacb46461826a82641504bc4bb02175d9c3c1c3a8eeab493d711c67c6d12d8d86ce
   languageName: node
   linkType: hard
 
@@ -1250,6 +1405,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-replace-supers@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-replace-supers@npm:8.1.5"
+  dependencies:
+    "@babel/helper-member-expression-to-functions": "npm:^8.1.5"
+    "@babel/helper-optimise-call-expression": "npm:^8.1.5"
+    "@babel/traverse": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/68300f17b1eac707b1c22136d10e3a167ac71d62c8c57fb3239e6412aecc0cf8026bb20df29c939d71f3bb6e58322adf396f5882f9a526ee89099ef9707a1c24
+  languageName: node
+  linkType: hard
+
 "@babel/helper-simple-access@npm:^7.20.2":
   version: 7.20.2
   resolution: "@babel/helper-simple-access@npm:7.20.2"
@@ -1275,6 +1443,16 @@ __metadata:
     "@babel/traverse": "npm:^7.25.9"
     "@babel/types": "npm:^7.25.9"
   checksum: 10/fdbb5248932198bc26daa6abf0d2ac42cab9c2dbb75b7e9f40d425c8f28f09620b886d40e7f9e4e08ffc7aaa2cefe6fc2c44be7c20e81f7526634702fb615bdc
+  languageName: node
+  linkType: hard
+
+"@babel/helper-skip-transparent-expression-wrappers@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-skip-transparent-expression-wrappers@npm:8.1.5"
+  dependencies:
+    "@babel/traverse": "npm:^8.1.5"
+    "@babel/types": "npm:^8.1.5"
+  checksum: 10/6ce629a2bc40d7c14754058dd9fbf10101e5d052c6fc7efc17ca4599a4c2833a6b381bc599083f8aeb9066f996c29909d8d52f0c23db214fc5b11288ff65e84e
   languageName: node
   linkType: hard
 
@@ -1324,6 +1502,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-string-parser@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-string-parser@npm:8.1.5"
+  checksum: 10/5ff0618234b9e2d4798c147c6aac63de3e3ac49f390293fbd8631086ac46e1b55b5abc9a6344f80b18ca02ab9f20886a74dd3b9b6fa9ddc964a272d68266ca25
+  languageName: node
+  linkType: hard
+
 "@babel/helper-validator-identifier@npm:^7.18.6, @babel/helper-validator-identifier@npm:^7.19.1":
   version: 7.19.1
   resolution: "@babel/helper-validator-identifier@npm:7.19.1"
@@ -1366,6 +1551,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-validator-identifier@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-validator-identifier@npm:8.1.5"
+  checksum: 10/ee0f5a9519706f3f8a0678718ae8a2709481c6e4bc0f18f79938ca54e8375b01e2c1f8624d049bc3b16624f50064b6b838fc392c14679639391d8f9e087a75ea
+  languageName: node
+  linkType: hard
+
 "@babel/helper-validator-option@npm:^7.18.6":
   version: 7.21.0
   resolution: "@babel/helper-validator-option@npm:7.21.0"
@@ -1394,6 +1586,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/helper-validator-option@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-validator-option@npm:8.1.5"
+  checksum: 10/6e56643af5584b9f17c764bbf4013121c6aea3ce689e7f67c7bd7dfcef3b152ebb2ee08cef9295f59c339289721fbbf533fd1b3f4403a40cd381d47400da729e
+  languageName: node
+  linkType: hard
+
 "@babel/helper-wrap-function@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/helper-wrap-function@npm:7.25.9"
@@ -1402,6 +1601,17 @@ __metadata:
     "@babel/traverse": "npm:^7.25.9"
     "@babel/types": "npm:^7.25.9"
   checksum: 10/988dcf49159f1c920d6b9486762a93767a6e84b5e593a6342bc235f3e47cc1cb0c048d8fca531a48143e6b7fce1ff12ddbf735cf5f62cb2f07192cf7c27b89cf
+  languageName: node
+  linkType: hard
+
+"@babel/helper-wrap-function@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/helper-wrap-function@npm:8.1.5"
+  dependencies:
+    "@babel/template": "npm:^8.1.5"
+    "@babel/traverse": "npm:^8.1.5"
+    "@babel/types": "npm:^8.1.5"
+  checksum: 10/440ef261f2e134b1acd2fbf4dd490e77308e178ec7e914df1b2c5d35ef79f50121f0ec04fd44a1ad14f68ccd2f967ff1a9abc1001cabfc8eef01e87066a218bc
   languageName: node
   linkType: hard
 
@@ -1518,6 +1728,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/parser@npm:^8.1.5, @babel/parser@npm:^8.1.6":
+  version: 8.1.6
+  resolution: "@babel/parser@npm:8.1.6"
+  dependencies:
+    "@babel/types": "npm:^8.1.6"
+  bin:
+    parser: bin/babel-parser.js
+  checksum: 10/996589afe80d3ed76271fe4d88928f820c7e1a9499461e572c7c126edcb6d811f43ce17e41be14aa6fab107a0be146670b0e24f2a24050cab560189269a18cbc
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-bugfix-firefox-class-in-computed-class-key@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-bugfix-firefox-class-in-computed-class-key@npm:7.25.9"
@@ -1527,6 +1748,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0
   checksum: 10/3c23ef34e3fd7da3578428cb488180ab6b7b96c9c141438374b6d87fa814d87de099f28098e5fc64726c19193a1da397e4d2351d40b459bcd2489993557e2c74
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-bugfix-firefox-class-in-computed-class-key@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-bugfix-firefox-class-in-computed-class-key@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/551ebc6b1d17eb124921ef91848fe6c71e9df23b4bbfa28f523672f15622ba5a6a6b60661aad049b8096176f9f949966579455d35cb4da7e04c4030ba93621fc
   languageName: node
   linkType: hard
 
@@ -1541,6 +1773,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-bugfix-safari-class-field-initializer-scope@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-bugfix-safari-class-field-initializer-scope@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/f1dbd4448547f353d58838c859bedfc42113eeaa122266a7c6cb848b2af2dac44ce3a48876e475786502aea63656a5fec283cff55cc862ef96697fd6d5410c2d
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression@npm:7.25.9"
@@ -1549,6 +1792,29 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0
   checksum: 10/a9d1ee3fd100d3eb6799a2f2bbd785296f356c531d75c9369f71541811fa324270258a374db103ce159156d006da2f33370330558d0133e6f7584152c34997ca
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/198765110434e0d978d3bfcb50e86291219a433ce0944ba2e3aa73e7a9074d48066ba8d4d047311c7698ebe44bb50be5ff509e7962077c7db495ce61823855f8
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-bugfix-safari-rest-destructuring-rhs-array@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-bugfix-safari-rest-destructuring-rhs-array@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/14b7da0310e379d3e51c0a636a2c97e7a59d7139319f4428b93112824ae58ceea50d28f7e710b3b37b2e4808263b20330eecb6b7ba31277fabd92689167ec8f3
   languageName: node
   linkType: hard
 
@@ -1565,6 +1831,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+    "@babel/plugin-transform-optional-chaining": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/c9ede595b5992cf6b52a312bd2e75b1fa7604bfb98281184e39ea6bc722b218abb684d5e715e848a97f4492b8c8d485bb02fb2f08ccddcff5273ead81aa464fd
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly@npm:7.25.9"
@@ -1574,6 +1853,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0
   checksum: 10/cb893e5deb9312a0120a399835b6614a016c036714de7123c8edabccc56a09c4455016e083c5c4dd485248546d4e5e55fc0e9132b3c3a9bd16abf534138fe3f2
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/e83de565cdd4ac0ad7ad1029a81ff46ccc87a37931c7e5c481fba97bc7b1128db599ad1750d5b5ffd526b2869b4bda85580edd01a6a322eae7794d875277ed75
   languageName: node
   linkType: hard
 
@@ -1589,16 +1879,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-proposal-decorators@npm:7.25.9":
-  version: 7.25.9
-  resolution: "@babel/plugin-proposal-decorators@npm:7.25.9"
+"@babel/plugin-proposal-decorators@npm:8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-proposal-decorators@npm:8.1.5"
   dependencies:
-    "@babel/helper-create-class-features-plugin": "npm:^7.25.9"
-    "@babel/helper-plugin-utils": "npm:^7.25.9"
-    "@babel/plugin-syntax-decorators": "npm:^7.25.9"
+    "@babel/helper-create-class-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/plugin-syntax-decorators": "npm:^8.1.5"
   peerDependencies:
-    "@babel/core": ^7.0.0-0
-  checksum: 10/f564de219ace3980cd679c719738390c02e2e6f562b330bfb941fab94c128bcb2b30e9970e1aae82d3b908703e162e4a62fb9269c7e9fb4bad83d0a56cdb41af
+    "@babel/core": ^8.0.0
+  checksum: 10/d5d815ce58480749fb3abe3e8af5255fa6df4d2bac7b42a405776ad9fbfff20c963d0eaa0f429d4997f58b96522ce1b8045955dbc5010d9d3290e036b80c903c
   languageName: node
   linkType: hard
 
@@ -1667,14 +1957,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-syntax-decorators@npm:^7.25.9":
-  version: 7.25.9
-  resolution: "@babel/plugin-syntax-decorators@npm:7.25.9"
+"@babel/plugin-syntax-decorators@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-syntax-decorators@npm:8.1.5"
   dependencies:
-    "@babel/helper-plugin-utils": "npm:^7.25.9"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
   peerDependencies:
-    "@babel/core": ^7.0.0-0
-  checksum: 10/e22e85c0a780b9c10619996d8e9fdb5f151869e53ce2b82ea05a52d393a1dbfda82e5896e9a75775a78ca7f91bca3b7d6864bec401ae1e9dc2b490dc044cad8d
+    "@babel/core": ^8.0.0
+  checksum: 10/5612cf3b4163916ba0295bcedb3e44240a75d6c1146837d4148658fa75085c08e0dc2349b0243e2c08920c00a6038983fc4f3a4193f46e0189124b610b139a2b
   languageName: node
   linkType: hard
 
@@ -1898,6 +2188,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-syntax-typescript@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-syntax-typescript@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/736ce6e846c5dc914ae7c259b076846fe4589e1d5c779074362b88162ea0b3954c384ce2c1d0713a2aa72b16171c3cf223448bf5a1ccbc43c6b8a70e09fce200
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-syntax-unicode-sets-regex@npm:^7.18.6":
   version: 7.18.6
   resolution: "@babel/plugin-syntax-unicode-sets-regex@npm:7.18.6"
@@ -1921,6 +2222,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-arrow-functions@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-arrow-functions@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/62e49b1fa4c0763781cfab2269b870cd32f9aaa5c3189e9f8b73c0f300137ca12392f1434cb70b4c7cf7c29c4df1bca71cdeeb9ef29e9adb0894a7f93ecd6e12
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-async-generator-functions@npm:^7.26.8":
   version: 7.26.8
   resolution: "@babel/plugin-transform-async-generator-functions@npm:7.26.8"
@@ -1931,6 +2243,19 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/8fb43823f56281b041dbd358de4f59fccb3e20aac133a439caaeb5aaa30671b3482da9a8515b169fef108148e937c1248b7d6383979c3b30f9348e3fabd29b8e
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-async-generator-functions@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-async-generator-functions@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-remap-async-to-generator": "npm:^8.1.5"
+    "@babel/traverse": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/1df63a49677a6651a4a5e08520e15199c9d2c3f893be6c57ba8438db2868b337edf940d894d136b452c55047050eaf9100d8bc42d56639ef8adfe4c742584bb0
   languageName: node
   linkType: hard
 
@@ -1947,6 +2272,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-async-to-generator@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-async-to-generator@npm:8.1.5"
+  dependencies:
+    "@babel/helper-module-imports": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-remap-async-to-generator": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/4b1ed0285bc47ff7bbdd825b9a5665dcd418f12bf4b1374e582729bf90b096452bf0f5a8d8074e2ca451b6d1a36dc4bf42b95b80d555c58ebaaae84886caf29a
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-block-scoped-functions@npm:^7.26.5":
   version: 7.26.5
   resolution: "@babel/plugin-transform-block-scoped-functions@npm:7.26.5"
@@ -1958,6 +2296,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-block-scoped-functions@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-block-scoped-functions@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/425930d3017747e175a27569d2524fac1e6ed5abd4eeee9f23f525993062d579e830692c773ed0643e480b685fb38f020aa607230c79a8bc4276064f73541aa7
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-block-scoping@npm:^7.25.9":
   version: 7.27.0
   resolution: "@babel/plugin-transform-block-scoping@npm:7.27.0"
@@ -1966,6 +2315,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/5195fc5890cb8253c4d774d742703832829caefa118a19bca7d9bb0b0c467b61459b89a2d526eb0d262969ed257226d1a77b2504deed0eeac62ffdf02c884095
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-block-scoping@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-block-scoping@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/3519667a8f40c60c84c10286c210104ea626d56ba93b41d46e574c84fdafbab753b9ec82b29ed0ce2110372c9a5b0b41c7cda94d6d819c48c366bc1b12f2293b
   languageName: node
   linkType: hard
 
@@ -1981,6 +2341,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-class-properties@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-class-properties@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-class-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/2bbb01f81c3478b586edece55e6eb0ea80539eed2ca70334eb161fa67c3fda6a3b36a4d99b82e4cda603c6f671fc8a794388acffb3ac1321a0cd73b17c73b60b
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-class-static-block@npm:^7.26.0":
   version: 7.26.0
   resolution: "@babel/plugin-transform-class-static-block@npm:7.26.0"
@@ -1990,6 +2362,18 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.12.0
   checksum: 10/60cba3f125a7bc4f90706af0a011697c7ffd2eddfba336ed6f84c5f358c44c3161af18b0202475241a96dee7964d96dd3a342f46dbf85b75b38bb789326e1766
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-class-static-block@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-class-static-block@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-class-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/cb77f056799641894066d44f803160c845fc77149c1233bc46009697fd0801510ba62a4ae992b0d716b3e180647b9ca268d8b738377671a9d17f256d856eb12c
   languageName: node
   linkType: hard
 
@@ -2009,6 +2393,22 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-classes@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-classes@npm:8.1.5"
+  dependencies:
+    "@babel/helper-annotate-as-pure": "npm:^8.1.5"
+    "@babel/helper-compilation-targets": "npm:^8.1.5"
+    "@babel/helper-globals": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-replace-supers": "npm:^8.1.5"
+    "@babel/traverse": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/969b0b4b960e1e3929dff58f54f7a21c94545c1408140a51069791de319f1d0b33dbff70950a6d5f2a1f5468e24bdb12c9f64a0ddd9894d083e60eb8adc95e8e
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-computed-properties@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-computed-properties@npm:7.25.9"
@@ -2021,6 +2421,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-computed-properties@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-computed-properties@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/e0a7482a2d7fe0931f543f818ebf4e1cbdb39211571c1d657db0675ca91948209e39419fc1266e8433c1cd753e46c90786c6f73c76334d873c0de580ab00f700
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-destructuring@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-destructuring@npm:7.25.9"
@@ -2029,6 +2440,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/51b24fbead910ad0547463b2d214dd08076b22a66234b9f878b8bac117603dd23e05090ff86e9ffc373214de23d3e5bf1b095fe54cce2ca16b010264d90cf4f5
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-destructuring@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-destructuring@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/edabff5bab603008ea35ac8b88f7c9b5aff84cb9514a5db93ed8f2934da48d0e4e07b88c1d5c39f2e3f3e3855660536a5349182467142c93881b7d059ee1bb55
   languageName: node
   linkType: hard
 
@@ -2044,6 +2466,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-dotall-regex@npm:^8.0.1, @babel/plugin-transform-dotall-regex@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-dotall-regex@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-regexp-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/5441e37c36be087aa796f2d0ec61793f920a93822ddcc568090bcdc226ba97b1fa0d796ea250fbf9a4aae3933a4fd2e8f3778130515891643d4c3f506663811a
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-duplicate-keys@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-duplicate-keys@npm:7.25.9"
@@ -2052,6 +2486,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/10dbb87bc09582416f9f97ca6c40563655abf33e3fd0fee25eeaeff28e946a06651192112a2bc2b18c314a638fa15c55b8365a677ef67aa490848cefdc57e1d8
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-duplicate-keys@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-duplicate-keys@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/a9867ea354a2297def6de393f4527c9f654d296bd6f2b91d2f4f19bcd5e97dc348270fb4d804cd66d8bb0e8df8af7f0c038e0964be42d71d76554e6d7b513df1
   languageName: node
   linkType: hard
 
@@ -2067,6 +2512,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-duplicate-named-capturing-groups-regex@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-duplicate-named-capturing-groups-regex@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-regexp-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/b6ad11e4a712c2743052f9ec34701d6530dd47446cb7488a5a5434e3a3f38d323f7733891906b170c74301a7940cfa20068e30f8c15bbfa98b60c0bd8557a08f
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-dynamic-import@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-dynamic-import@npm:7.25.9"
@@ -2075,6 +2532,29 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/aaca1ccda819be9b2b85af47ba08ddd2210ff2dbea222f26e4cd33f97ab020884bf81a66197e50872721e9daf36ceb5659502c82199884ea74d5d75ecda5c58b
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-dynamic-import@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-dynamic-import@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/9ea1f4ff40fadf4e9c4c6a3485481bc57fb56b1182b9d68719983b984ab0b567624ecf72f96703ce562266d614f3f1c14852ca19d1b17a8bc9a30845ff1e3810
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-explicit-resource-management@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-explicit-resource-management@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/plugin-transform-destructuring": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/07cfff2f22f5af8df2e6bf5611d9334f3ba0decda55c3167611f268bf3c2a559648758e4b54ebc5a88be693c9e7ec8085d7df477cdc3067dfd0f44fb00fbda67
   languageName: node
   linkType: hard
 
@@ -2089,6 +2569,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-exponentiation-operator@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-exponentiation-operator@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/64f240a04aa9949278ae01d4f451a70a0d9eab7fafc7e82db2535afa6ab2c0515c384f1f0c177d8f8dc40524faae086c4e289e3630b11ad692f2adb4a835e063
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-export-namespace-from@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-export-namespace-from@npm:7.25.9"
@@ -2097,6 +2589,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/4dfe8df86c5b1d085d591290874bb2d78a9063090d71567ed657a418010ad333c3f48af2c974b865f53bbb718987a065f89828d43279a7751db1a56c9229078d
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-export-namespace-from@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-export-namespace-from@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/919461797a0197bd02ec9f3442783c0a98f3117de5649ab659773c33180f009cc50546c5f0471f253af1eb72e8504fd1c3a6e714ab15b6869d69cc8d886ddf72
   languageName: node
   linkType: hard
 
@@ -2109,6 +2612,18 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/25df1ea3bcecc1bcef99f273fbd8f4a73a509ab7ef3db93629817cb02f9d24868ca3760347f864c8fa4ab79ffa86fb09b2f2de1f2ba1f73f27dbe0c3973c6868
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-for-of@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-for-of@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/983fe3bc78f9cf017f192d2dc9588b064de57dddc93fc5adb624340cf25ee07fe29d76772634b6721bee486ddf9e8ed64900ef9f70d93bd4c117d81ce856631e
   languageName: node
   linkType: hard
 
@@ -2125,6 +2640,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-function-name@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-function-name@npm:8.1.5"
+  dependencies:
+    "@babel/helper-compilation-targets": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/9a4de871994ebcdd5e943b71f544c56e29e253494289fb5c41bb5e9cabd76f3b2cb7de6e6e81fe21603a4f751866e36ed19447e3fe3035b124a9dc44f9a6b958
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-json-strings@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-json-strings@npm:7.25.9"
@@ -2133,6 +2660,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/e2498d84761cfd05aaea53799933d55af309c9d6204e66b38778792d171e4d1311ad34f334259a3aa3407dd0446f6bd3e390a1fcb8ce2e42fe5aabed0e41bee1
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-json-strings@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-json-strings@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/6a1e1aa4fb87714ea72028321a640cac64e435b62cef23133e07596f92cbf01193f72a9747a5f22a1e181652ac5c7322de80434d90db13a7c9962ec16cb09952
   languageName: node
   linkType: hard
 
@@ -2147,6 +2685,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-literals@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-literals@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/71a2c1dbc342c2c24ad069797f6bc506c6595a4e4456ffb7f975fcb2f894a0532b84b87bb9a68b57af692b36a0eb6c8c0e17b49d4b05c6bc5e78573fd9fc0295
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-logical-assignment-operators@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-logical-assignment-operators@npm:7.25.9"
@@ -2155,6 +2704,18 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/8c6febb4ac53852314d28b5e2c23d5dbbff7bf1e57d61f9672e0d97531ef7778b3f0ad698dcf1179f5486e626c77127508916a65eb846a89e98a92f70ed3537b
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-logical-assignment-operators@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-logical-assignment-operators@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/dea73960eeabdaeb36fd404344a7a7854e8dfe75b4beffef2b3d23c28500f75d843810562c3040fa27a4dd4d2284a9c309b560e41012bcbbb797792fcf8c84fc
   languageName: node
   linkType: hard
 
@@ -2169,6 +2730,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-member-expression-literals@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-member-expression-literals@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/33377eba380169865132bf5ae6a55b0efeea032e6002a1b76634f755561872d41bfc2efa15d80406b524e0af2431b9278a59fa3642365d15f78510b8002cb493
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-modules-amd@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-modules-amd@npm:7.25.9"
@@ -2178,6 +2750,18 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/75d34c6e709a23bcfa0e06f722c9a72b1d9ac3e7d72a07ef54a943d32f65f97cbbf0e387d874eb9d9b4c8d33045edfa8e8441d0f8794f3c2b9f1d71b928acf2c
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-modules-amd@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-modules-amd@npm:8.1.5"
+  dependencies:
+    "@babel/helper-module-transforms": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/f93d64c9ec59147cf2935f73af402a9c96108a389157cdd1c437c0b4e24696cc2c1211ee1ed62160e9818e7d13f729995a52986fe9525292545bd940d1ad8c33
   languageName: node
   linkType: hard
 
@@ -2206,6 +2790,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-modules-commonjs@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-modules-commonjs@npm:8.1.5"
+  dependencies:
+    "@babel/helper-module-transforms": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/8cb90be209946c3b7be830a1319d491ef2c18f8ae04e055b0f17f231b832a8cb166dd0826d1dab6a8f51f000144862509006acaed9e3ac9f435dcd623cf5c14c
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-modules-systemjs@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-modules-systemjs@npm:7.25.9"
@@ -2217,6 +2813,19 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/03145aa89b7c867941a03755216cfb503df6d475a78df84849a157fa5f2fcc17ba114a968d0579ae34e7c61403f35d1ba5d188fdfb9ad05f19354eb7605792f9
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-modules-systemjs@npm:^8.1.5":
+  version: 8.1.6
+  resolution: "@babel/plugin-transform-modules-systemjs@npm:8.1.6"
+  dependencies:
+    "@babel/helper-module-transforms": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-validator-identifier": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/1456bccef9f43e6cf7c6292e45ae550febabdbe2c9c69d12c86681fdd7300714a9d8de840e3d5dae877602bc621b5fc0699f7c7adc0af665b130d5daddbe85da
   languageName: node
   linkType: hard
 
@@ -2232,6 +2841,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-modules-umd@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-modules-umd@npm:8.1.5"
+  dependencies:
+    "@babel/helper-module-transforms": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/84c04f43f2f274407961a43423d1ae5e186ac0d29bd472a46e4af513c1445e0e8396f8cdbbe566fd8225046d37a3daa211da5e9abb1e4e02e44a181830c2e166
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-named-capturing-groups-regex@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-named-capturing-groups-regex@npm:7.25.9"
@@ -2241,6 +2862,18 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0
   checksum: 10/434346ba05cf74e3f4704b3bdd439287b95cd2a8676afcdc607810b8c38b6f4798cd69c1419726b2e4c7204e62e4a04d31b0360e91ca57a930521c9211e07789
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-named-capturing-groups-regex@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-named-capturing-groups-regex@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-regexp-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/5dcd29dd1af86da83bf9436b2ba81629561ebd8a1becfd489df866069a8a9e72f7c68b4613ec98da8cbfa19d691717d0869f2f15c5b42f6e6cc08d6c4bfcf1fe
   languageName: node
   linkType: hard
 
@@ -2255,6 +2888,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-new-target@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-new-target@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/55a653a0c0a5581df9aa506cb4b421f640eeae857adb11314170043d83c7b06a2ccd4534ae81e1a2b2722d6dd275c9c71ac20b8efc16f574259df7bcab18e52b
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-nullish-coalescing-operator@npm:^7.26.6":
   version: 7.26.6
   resolution: "@babel/plugin-transform-nullish-coalescing-operator@npm:7.26.6"
@@ -2266,6 +2910,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-nullish-coalescing-operator@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-nullish-coalescing-operator@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/852c8a215a1738a5708a83d93ea232205168ae3ef7f86b1d08f745fb3fac5a3ac1b5f1dd24eebe9a46173840e144974ec5f96852e1a78118100638a65c220a91
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-numeric-separator@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-numeric-separator@npm:7.25.9"
@@ -2274,6 +2929,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/0528ef041ed88e8c3f51624ee87b8182a7f246fe4013f0572788e0727d20795b558f2b82e3989b5dd416cbd339500f0d88857de41b6d3b6fdacb1d5344bcc5b1
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-numeric-separator@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-numeric-separator@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/1863b115ea605fa91840568d3b75e74d240427f6729b70e9991dac9f568598866cfaca30107061871444da115c2b8239d70777df57d0d3bbfa5e720ce4f128ab
   languageName: node
   linkType: hard
 
@@ -2290,6 +2956,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-object-rest-spread@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-object-rest-spread@npm:8.1.5"
+  dependencies:
+    "@babel/helper-compilation-targets": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/plugin-transform-destructuring": "npm:^8.1.5"
+    "@babel/plugin-transform-parameters": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/24a8e22ec74f48a93b38f22fdbe88e44ebc403e86edfc53180580f0d493604a7f4bbe276fa73f23e6b5854d39f8a455e72476c0081908cf10ad385bf3a130102
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-object-super@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-object-super@npm:7.25.9"
@@ -2302,6 +2982,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-object-super@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-object-super@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-replace-supers": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/d7d92c42aa9044cace53719e66836aa86c5badacb2cc798053b6e1a357d28e933f69c1cdde605b4de2732426261d2dfcbe53bf3702d16176a4ab70666126decc
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-optional-catch-binding@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-optional-catch-binding@npm:7.25.9"
@@ -2310,6 +3002,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/b46a8d1e91829f3db5c252583eb00d05a779b4660abeea5500fda0f8ffa3584fd18299443c22f7fddf0ed9dfdb73c782c43b445dc468d4f89803f2356963b406
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-optional-catch-binding@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-optional-catch-binding@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/9c151a2a0380ea79ee5f60f971435789ad1a0daa2faac0832251bba55c4072ad84231d3269d02a9d2f72ac83d91e5ffe75ad40c03d18d76bf7dbefa9ae898660
   languageName: node
   linkType: hard
 
@@ -2325,6 +3028,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-optional-chaining@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-optional-chaining@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/547a62d5107ea133349caca19b2129ff679563ac8f334c3df113d557299e74896e5fa5700608475b03286cff1d6698ab35e4c3ab7a01a9f04a7c5c484e80f2a1
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-parameters@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-parameters@npm:7.25.9"
@@ -2333,6 +3048,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/014009a1763deb41fe9f0dbca2c4489ce0ac83dd87395f488492e8eb52399f6c883d5bd591bae3b8836f2460c3937fcebd07e57dce1e0bfe30cdbc63fdfc9d3a
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-parameters@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-parameters@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/33fbcb937bb1f860e23f71f063ddc1e42db30f469f1224db4fb30b09ef4f8efa63f42b7438e73a9c158910e7b56304ccde3f5fc4888661abd8853c722c16bb3e
   languageName: node
   linkType: hard
 
@@ -2345,6 +3071,18 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/6e3671b352c267847c53a170a1937210fa8151764d70d25005e711ef9b21969aaf422acc14f9f7fb86bc0e4ec43e7aefcc0ad9196ae02d262ec10f509f126a58
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-private-methods@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-private-methods@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-class-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/1ce6d2e9826952dcd404ed79f0815c547c8ab517ae13365a9aa089b67912cde5108a86e7cf9a0f5ce46129d155426a2e6c7d98fff4ab8130b663593069b16f0b
   languageName: node
   linkType: hard
 
@@ -2361,6 +3099,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-private-property-in-object@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-private-property-in-object@npm:8.1.5"
+  dependencies:
+    "@babel/helper-annotate-as-pure": "npm:^8.1.5"
+    "@babel/helper-create-class-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/638619e047b0bcae1570e0b2cc005a7a85ee06fc2ed48d7cec3e96719d8c3164fc1b5222ce0e6164b39a8287e97c2f2598d7ec7604d2a189368ba6fc7b9e4fcb
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-property-literals@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-property-literals@npm:7.25.9"
@@ -2369,6 +3120,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/436046ab07d54a9b44a384eeffec701d4e959a37a7547dda72e069e751ca7ff753d1782a8339e354b97c78a868b49ea97bf41bf5a44c6d7a3c0a05ad40eeb49c
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-property-literals@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-property-literals@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/1a8149b3ef417f8a4ab530a090a6f0a68a839f7bd82df0f1fd5b2b3b318f37333308ec44f862e69331735942c690a35c53c50cc99f9b3d96bab8e8c99a1f36b0
   languageName: node
   linkType: hard
 
@@ -2493,6 +3255,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-regenerator@npm:^8.1.5":
+  version: 8.1.6
+  resolution: "@babel/plugin-transform-regenerator@npm:8.1.6"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/8bca04f9fd4ddabc0c40e042b946249653503be63cb92d1664e7bdd6d561302b8f48192c0f4f4d25624acb24534103b5858ed700d99fc36b0b03e09a21f55a61
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-regexp-modifiers@npm:^7.26.0":
   version: 7.26.0
   resolution: "@babel/plugin-transform-regexp-modifiers@npm:7.26.0"
@@ -2505,6 +3278,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-regexp-modifiers@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-regexp-modifiers@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-regexp-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/9d219fb45ed77d91c2993c95a9512e0692e2fae416615e44a5f6f8baea2489850abd385753fab06db65e865b75f3234cd2ff015a1a99bf5fc2027fd2fee95a62
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-reserved-words@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-reserved-words@npm:7.25.9"
@@ -2513,6 +3298,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/8beda04481b25767acbd1f6b9ef7b3a9c12fbd9dcb24df45a6ad120e1dc4b247c073db60ac742f9093657d6d8c050501fc0606af042f81a3bb6a3ff862cddc47
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-reserved-words@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-reserved-words@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/aa1916b688c3d3460ed3e554f21fd137d83d9e8cf5cf8cac8bb1af4b21d69551a377c654669733d99f9c1b0340fa1e3eb020f6d43c70cc430da3c6d40bab119e
   languageName: node
   linkType: hard
 
@@ -2543,6 +3339,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-shorthand-properties@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-shorthand-properties@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/6503cb371b6be422fbc31014efed58d642eb56783488928eac79ea69e7cd0a78726cb9d78c2875778948fd4a33a072ac40897f1146dc6761733f13eb34e9032b
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-spread@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-spread@npm:7.25.9"
@@ -2552,6 +3359,18 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/fe72c6545267176cdc9b6f32f30f9ced37c1cafa1290e4436b83b8f377b4f1c175dad404228c96e3efdec75da692f15bfb9db2108fcd9ad260bc9968778ee41e
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-spread@npm:^8.1.5":
+  version: 8.1.6
+  resolution: "@babel/plugin-transform-spread@npm:8.1.6"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/ccb15694adb11b94441751c6df29ba8af15144eede92680b723b120900060c1d45496fb25402c7b8ff69f0dcb42bfc84bd5f9a6985eaedf707a4fc344a2e470c
   languageName: node
   linkType: hard
 
@@ -2566,6 +3385,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-sticky-regex@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-sticky-regex@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/32990347d37fe565197673d691f4c2db100f0d56c1a38b7dd7554f7728b97f72d48923118ff7b0d609bc92594e607a4cd2d545d745af3f60afb793d908ccfbe5
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-template-literals@npm:^7.26.8":
   version: 7.26.8
   resolution: "@babel/plugin-transform-template-literals@npm:7.26.8"
@@ -2577,6 +3407,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-template-literals@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-template-literals@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/7f2af5c0dca25f9e9c516cb6879ae5c0b0f69a009a72fc6dd11a42b4710b27e494b2aa4903b71309a2eebe566ed0cfaaf3527609e734302b122fecca81cc3fb9
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-typeof-symbol@npm:^7.26.7":
   version: 7.27.0
   resolution: "@babel/plugin-transform-typeof-symbol@npm:7.27.0"
@@ -2585,6 +3426,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/cd97a99c9aa62351fa258cc2de403a0cd8839461a5bdd648e18c8331998ca47573d2b122afda647da291c906952f65d96f68d0a53d287cf1bd34cf7e32d2bbb0
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-typeof-symbol@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-typeof-symbol@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/85c96c5f89336b2eee551acdd6c96d3c33ff48f09bfaf4a065f41e817520b9678524894ebe6af9d1bad41f8373cb881999dffc2c6f84b43018737d513f703d00
   languageName: node
   linkType: hard
 
@@ -2603,6 +3455,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-typescript@npm:^8.1.5":
+  version: 8.1.6
+  resolution: "@babel/plugin-transform-typescript@npm:8.1.6"
+  dependencies:
+    "@babel/helper-annotate-as-pure": "npm:^8.1.5"
+    "@babel/helper-create-class-features-plugin": "npm:^8.1.6"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-skip-transparent-expression-wrappers": "npm:^8.1.5"
+    "@babel/plugin-syntax-typescript": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/7bd886dda658e393adb406f27456840fe46655585d6cbd77c2aaacabca709c619248493d363aeb83e149f28173c2d9589f01f1f9f050a233012d0a00e90c022a
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-unicode-escapes@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-unicode-escapes@npm:7.25.9"
@@ -2611,6 +3478,17 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/f138cbee539963fb3da13f684e6f33c9f7495220369ae12a682b358f1e25ac68936825562c38eae87f01ac9992b2129208b35ec18533567fc805ce5ed0ffd775
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-unicode-escapes@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-unicode-escapes@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/c064988ae26042cfcb8b789fbca41a31a9822258f3a85b6d49a8867a111a8228f46fb4a0220d15ea62972a5c5367fdd44863ee5b5fca0794ad42647b1282465e
   languageName: node
   linkType: hard
 
@@ -2626,6 +3504,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-transform-unicode-property-regex@npm:^8.0.1, @babel/plugin-transform-unicode-property-regex@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-unicode-property-regex@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-regexp-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/fff0140979c034168dbba08d164bbe218ec4a567ffdc033680ada09565c489181e6628b61e6ddd82597a750fe88c5809f828a1d60195eec0bb510a5d83c72063
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-transform-unicode-regex@npm:^7.25.9":
   version: 7.25.9
   resolution: "@babel/plugin-transform-unicode-regex@npm:7.25.9"
@@ -2635,6 +3525,18 @@ __metadata:
   peerDependencies:
     "@babel/core": ^7.0.0-0
   checksum: 10/e8baae867526e179467c6ef5280d70390fa7388f8763a19a27c21302dd59b121032568be080749514b097097ceb9af716bf4b90638f1b3cf689aa837ba20150f
+  languageName: node
+  linkType: hard
+
+"@babel/plugin-transform-unicode-regex@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-unicode-regex@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-regexp-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/df18a3aa8d124cbfc7cfe73edbdeb0b4f777d0948339052fd6dd0b0bd68c0663bfb6df90898cf5e99ebe8832d71fd458618fc08322ab9de5b287ecd74fc5b7dd
   languageName: node
   linkType: hard
 
@@ -2650,7 +3552,92 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/preset-env@npm:7.26.9, @babel/preset-env@npm:^7.20.2, @babel/preset-env@npm:^7.25.9":
+"@babel/plugin-transform-unicode-sets-regex@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-unicode-sets-regex@npm:8.1.5"
+  dependencies:
+    "@babel/helper-create-regexp-features-plugin": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/c731ffe872b5e4bc5c824ff26cba9efeefd11822b5b121039fc8cf28e0bf58271decacdee990bb3fece4a295ab126b22bdeebd035cc809d3225fe28b83bb9726
+  languageName: node
+  linkType: hard
+
+"@babel/preset-env@npm:8.1.5":
+  version: 8.1.5
+  resolution: "@babel/preset-env@npm:8.1.5"
+  dependencies:
+    "@babel/compat-data": "npm:^8.1.5"
+    "@babel/helper-compilation-targets": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-validator-option": "npm:^8.1.5"
+    "@babel/plugin-bugfix-firefox-class-in-computed-class-key": "npm:^8.1.5"
+    "@babel/plugin-bugfix-safari-class-field-initializer-scope": "npm:^8.1.5"
+    "@babel/plugin-bugfix-safari-id-destructuring-collision-in-function-expression": "npm:^8.1.5"
+    "@babel/plugin-bugfix-safari-rest-destructuring-rhs-array": "npm:^8.1.5"
+    "@babel/plugin-bugfix-v8-spread-parameters-in-optional-chaining": "npm:^8.1.5"
+    "@babel/plugin-bugfix-v8-static-class-fields-redefine-readonly": "npm:^8.1.5"
+    "@babel/plugin-transform-arrow-functions": "npm:^8.1.5"
+    "@babel/plugin-transform-async-generator-functions": "npm:^8.1.5"
+    "@babel/plugin-transform-async-to-generator": "npm:^8.1.5"
+    "@babel/plugin-transform-block-scoped-functions": "npm:^8.1.5"
+    "@babel/plugin-transform-block-scoping": "npm:^8.1.5"
+    "@babel/plugin-transform-class-properties": "npm:^8.1.5"
+    "@babel/plugin-transform-class-static-block": "npm:^8.1.5"
+    "@babel/plugin-transform-classes": "npm:^8.1.5"
+    "@babel/plugin-transform-computed-properties": "npm:^8.1.5"
+    "@babel/plugin-transform-destructuring": "npm:^8.1.5"
+    "@babel/plugin-transform-dotall-regex": "npm:^8.1.5"
+    "@babel/plugin-transform-duplicate-keys": "npm:^8.1.5"
+    "@babel/plugin-transform-duplicate-named-capturing-groups-regex": "npm:^8.1.5"
+    "@babel/plugin-transform-dynamic-import": "npm:^8.1.5"
+    "@babel/plugin-transform-explicit-resource-management": "npm:^8.1.5"
+    "@babel/plugin-transform-exponentiation-operator": "npm:^8.1.5"
+    "@babel/plugin-transform-export-namespace-from": "npm:^8.1.5"
+    "@babel/plugin-transform-for-of": "npm:^8.1.5"
+    "@babel/plugin-transform-function-name": "npm:^8.1.5"
+    "@babel/plugin-transform-json-strings": "npm:^8.1.5"
+    "@babel/plugin-transform-literals": "npm:^8.1.5"
+    "@babel/plugin-transform-logical-assignment-operators": "npm:^8.1.5"
+    "@babel/plugin-transform-member-expression-literals": "npm:^8.1.5"
+    "@babel/plugin-transform-modules-amd": "npm:^8.1.5"
+    "@babel/plugin-transform-modules-commonjs": "npm:^8.1.5"
+    "@babel/plugin-transform-modules-systemjs": "npm:^8.1.5"
+    "@babel/plugin-transform-modules-umd": "npm:^8.1.5"
+    "@babel/plugin-transform-named-capturing-groups-regex": "npm:^8.1.5"
+    "@babel/plugin-transform-new-target": "npm:^8.1.5"
+    "@babel/plugin-transform-nullish-coalescing-operator": "npm:^8.1.5"
+    "@babel/plugin-transform-numeric-separator": "npm:^8.1.5"
+    "@babel/plugin-transform-object-rest-spread": "npm:^8.1.5"
+    "@babel/plugin-transform-object-super": "npm:^8.1.5"
+    "@babel/plugin-transform-optional-catch-binding": "npm:^8.1.5"
+    "@babel/plugin-transform-optional-chaining": "npm:^8.1.5"
+    "@babel/plugin-transform-parameters": "npm:^8.1.5"
+    "@babel/plugin-transform-private-methods": "npm:^8.1.5"
+    "@babel/plugin-transform-private-property-in-object": "npm:^8.1.5"
+    "@babel/plugin-transform-property-literals": "npm:^8.1.5"
+    "@babel/plugin-transform-regenerator": "npm:^8.1.5"
+    "@babel/plugin-transform-regexp-modifiers": "npm:^8.1.5"
+    "@babel/plugin-transform-reserved-words": "npm:^8.1.5"
+    "@babel/plugin-transform-shorthand-properties": "npm:^8.1.5"
+    "@babel/plugin-transform-spread": "npm:^8.1.5"
+    "@babel/plugin-transform-sticky-regex": "npm:^8.1.5"
+    "@babel/plugin-transform-template-literals": "npm:^8.1.5"
+    "@babel/plugin-transform-typeof-symbol": "npm:^8.1.5"
+    "@babel/plugin-transform-unicode-escapes": "npm:^8.1.5"
+    "@babel/plugin-transform-unicode-property-regex": "npm:^8.1.5"
+    "@babel/plugin-transform-unicode-regex": "npm:^8.1.5"
+    "@babel/plugin-transform-unicode-sets-regex": "npm:^8.1.5"
+    "@babel/preset-modules": "npm:^0.2.0"
+    verkit: "npm:^0.5.0"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/80034fe54c15435fa353c545c328e98ad5a4426920431259b349b18360b4d5791384babfaa5c97a550a904b956cc69185446cc0091c4166e4b6597beab62f09d
+  languageName: node
+  linkType: hard
+
+"@babel/preset-env@npm:^7.20.2, @babel/preset-env@npm:^7.25.9":
   version: 7.26.9
   resolution: "@babel/preset-env@npm:7.26.9"
   dependencies:
@@ -2742,6 +3729,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/preset-modules@npm:^0.2.0":
+  version: 0.2.0
+  resolution: "@babel/preset-modules@npm:0.2.0"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.0.1"
+    "@babel/plugin-transform-dotall-regex": "npm:^8.0.1"
+    "@babel/plugin-transform-unicode-property-regex": "npm:^8.0.1"
+    "@babel/types": "npm:^8.0.0"
+    esutils: "npm:^2.0.2"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/65374d86b8e6caeb31452ce180a467c28501bda2fb46590c12a3b3eb2129b358b6b67ac5ceee9101d455161c362b1020d00e9433e3e281dd4449262fc75cc317
+  languageName: node
+  linkType: hard
+
 "@babel/preset-react@npm:^7.18.6":
   version: 7.18.6
   resolution: "@babel/preset-react@npm:7.18.6"
@@ -2774,7 +3776,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/preset-typescript@npm:7.27.0, @babel/preset-typescript@npm:^7.21.0, @babel/preset-typescript@npm:^7.25.9":
+"@babel/preset-typescript@npm:8.1.5":
+  version: 8.1.5
+  resolution: "@babel/preset-typescript@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-validator-option": "npm:^8.1.5"
+    "@babel/plugin-transform-modules-commonjs": "npm:^8.1.5"
+    "@babel/plugin-transform-typescript": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/9e1ec7e051b91e515daf84bc3df29c115f0c246d0c9533fd76d7cd93598371403f44e1e9406e53a3feadf6a04b942d931a120ae6e28ef112371dc866d01d1592
+  languageName: node
+  linkType: hard
+
+"@babel/preset-typescript@npm:^7.21.0, @babel/preset-typescript@npm:^7.25.9":
   version: 7.27.0
   resolution: "@babel/preset-typescript@npm:7.27.0"
   dependencies:
@@ -2879,6 +3895,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/template@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/template@npm:8.1.5"
+  dependencies:
+    "@babel/code-frame": "npm:^8.1.5"
+    "@babel/parser": "npm:^8.1.5"
+    "@babel/types": "npm:^8.1.5"
+  checksum: 10/2c71ceaa1046d2a5b89ddd0a11d12d3e5f75f6ad595cd4b1274232e4c937ab8eb55eecde14dd575716c65ac2316b34459b00ebc71b8f83555401a8456b04917d
+  languageName: node
+  linkType: hard
+
 "@babel/traverse@npm:^7.20.7, @babel/traverse@npm:^7.21.0, @babel/traverse@npm:^7.21.2, @babel/traverse@npm:^7.21.3":
   version: 7.23.2
   resolution: "@babel/traverse@npm:7.23.2"
@@ -2939,6 +3966,21 @@ __metadata:
     debug: "npm:^4.3.1"
     globals: "npm:^11.1.0"
   checksum: 10/4debb80b9068a46e188e478272f3b6820e16d17e2651e82d0a0457176b0c3b2489994f0a0d6e8941ee90218b0a8a69fe52ba350c1aa66eb4c72570d6b2405f91
+  languageName: node
+  linkType: hard
+
+"@babel/traverse@npm:^8.1.5, @babel/traverse@npm:^8.1.6":
+  version: 8.1.6
+  resolution: "@babel/traverse@npm:8.1.6"
+  dependencies:
+    "@babel/code-frame": "npm:^8.1.5"
+    "@babel/generator": "npm:^8.1.5"
+    "@babel/helper-globals": "npm:^8.1.5"
+    "@babel/parser": "npm:^8.1.6"
+    "@babel/template": "npm:^8.1.5"
+    "@babel/types": "npm:^8.1.6"
+    obug: "npm:^3.0.0"
+  checksum: 10/3b02655f1384e03cd25ef06932df9fa99300419f30efa9be8e541f1882b33d7e3135732030aede642c1d67247d16b247d099cb1ad64804ccfb96c1c45ceaf2d1
   languageName: node
   linkType: hard
 
@@ -3013,6 +4055,16 @@ __metadata:
     "@babel/helper-string-parser": "npm:^7.27.1"
     "@babel/helper-validator-identifier": "npm:^7.27.1"
   checksum: 10/174741c667775680628a09117828bbeffb35ea543f59bf80649d0d60672f7815a0740ddece3cca87516199033a039166a6936434131fce2b6a820227e64f91ae
+  languageName: node
+  linkType: hard
+
+"@babel/types@npm:^8.0.0, @babel/types@npm:^8.1.5, @babel/types@npm:^8.1.6":
+  version: 8.1.6
+  resolution: "@babel/types@npm:8.1.6"
+  dependencies:
+    "@babel/helper-string-parser": "npm:^8.1.5"
+    "@babel/helper-validator-identifier": "npm:^8.1.5"
+  checksum: 10/dd6ecb76ee22125249521b0344f934c9e1275661b04fe2c5fb12e2f70f300701761482ddc3ad09f82eedcc601b6ece65560e56447c842820242cff2dc98198a1
   languageName: node
   linkType: hard
 
@@ -4802,10 +5854,10 @@ __metadata:
   dependencies:
     "@babel/core": "npm:7.26.10"
     "@babel/plugin-proposal-class-properties": "npm:7.18.6"
-    "@babel/plugin-proposal-decorators": "npm:7.25.9"
+    "@babel/plugin-proposal-decorators": "npm:8.1.5"
     "@babel/plugin-proposal-nullish-coalescing-operator": "npm:7.18.6"
-    "@babel/preset-env": "npm:7.26.9"
-    "@babel/preset-typescript": "npm:7.27.0"
+    "@babel/preset-env": "npm:8.1.5"
+    "@babel/preset-typescript": "npm:8.1.5"
     "@changesets/cli": "npm:2.29.1"
     "@commitlint/cli": "npm:19.8.1"
     "@commitlint/config-angular": "npm:19.8.1"
@@ -6109,6 +7161,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@jridgewell/gen-mapping@npm:0.4.0-beta.0":
+  version: 0.4.0-beta.0
+  resolution: "@jridgewell/gen-mapping@npm:0.4.0-beta.0"
+  dependencies:
+    "@jridgewell/sourcemap-codec": "npm:^1.6.0-beta.0"
+    "@jridgewell/trace-mapping": "npm:^0.3.24"
+  checksum: 10/57be5567be163d42aaf95db0fc31d7191d623b3718933f0d17e847d039cf206eab6a3b83adba0411d0cee4ad7660660cf50c92572bf7d8bbd7d87b31a3aa1290
+  languageName: node
+  linkType: hard
+
 "@jridgewell/gen-mapping@npm:^0.1.0":
   version: 0.1.1
   resolution: "@jridgewell/gen-mapping@npm:0.1.1"
@@ -6210,6 +7272,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@jridgewell/sourcemap-codec@npm:^1.6.0-beta.0":
+  version: 1.6.0
+  resolution: "@jridgewell/sourcemap-codec@npm:1.6.0"
+  checksum: 10/eb53fbf7eb4051302a599d6b91425f381168b2856f321336fb00852cea1e0c1904af2610c157b1535e94a61caa98f0bd068d1d0394dd46adf9e9c45c4e11af91
+  languageName: node
+  linkType: hard
+
 "@jridgewell/trace-mapping@npm:0.3.9":
   version: 0.3.9
   resolution: "@jridgewell/trace-mapping@npm:0.3.9"
@@ -6247,6 +7316,16 @@ __metadata:
     "@jridgewell/resolve-uri": "npm:^3.1.0"
     "@jridgewell/sourcemap-codec": "npm:^1.4.14"
   checksum: 10/dced32160a44b49d531b80a4a2159dceab6b3ddf0c8e95a0deae4b0e894b172defa63d5ac52a19c2068e1fe7d31ea4ba931fbeec103233ecb4208953967120fc
+  languageName: node
+  linkType: hard
+
+"@jridgewell/trace-mapping@npm:^0.3.31":
+  version: 0.3.31
+  resolution: "@jridgewell/trace-mapping@npm:0.3.31"
+  dependencies:
+    "@jridgewell/resolve-uri": "npm:^3.1.0"
+    "@jridgewell/sourcemap-codec": "npm:^1.4.14"
+  checksum: 10/da0283270e691bdb5543806077548532791608e52386cfbbf3b9e8fb00457859d1bd01d512851161c886eb3a2f3ce6fd9bcf25db8edf3bddedd275bd4a88d606
   languageName: node
   linkType: hard
 
@@ -7624,6 +8703,13 @@ __metadata:
   dependencies:
     "@types/istanbul-lib-report": "npm:*"
   checksum: 10/93eb18835770b3431f68ae9ac1ca91741ab85f7606f310a34b3586b5a34450ec038c3eed7ab19266635499594de52ff73723a54a72a75b9f7d6a956f01edee95
+  languageName: node
+  linkType: hard
+
+"@types/jsesc@npm:^2.5.0":
+  version: 2.5.1
+  resolution: "@types/jsesc@npm:2.5.1"
+  checksum: 10/25407775ed621790d2eec0cc51e194bd0d67a82e39204fd9748899c249ef965e17d9e6560f6c658773714f6d45a259465f3639790bb55750ebb168ee23801596
   languageName: node
   linkType: hard
 
@@ -12639,6 +13725,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"flru@npm:1.0.2":
+  version: 1.0.2
+  resolution: "flru@npm:1.0.2"
+  checksum: 10/eb83ad671537f0f42fc658704d1f137bcb7bd65c1c41cb01ddc1dcf298fe601e06a9dc93f6f492e0c761a2c027ddd2a9c267b503af66da663937ed4d17db61b7
+  languageName: node
+  linkType: hard
+
 "follow-redirects@npm:^1.0.0":
   version: 1.15.6
   resolution: "follow-redirects@npm:1.15.6"
@@ -15665,6 +16758,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"js-tokens@npm:^10.0.0":
+  version: 10.0.2
+  resolution: "js-tokens@npm:10.0.2"
+  checksum: 10/2a06e12d40e7ffb0ad5eccc6e52933c2df1c8c3cb2366c745c6170f0a6f049a14dfe355c1208a4ca81cc3d57aa9373ab21de53bcd302e31840dd53bc54d006fa
+  languageName: node
+  linkType: hard
+
 "js-tokens@npm:^3.0.0 || ^4.0.0, js-tokens@npm:^4.0.0":
   version: 4.0.0
   resolution: "js-tokens@npm:4.0.0"
@@ -15719,6 +16819,15 @@ __metadata:
   bin:
     jsesc: bin/jsesc
   checksum: 10/fab949f585c71e169c5cbe00f049f20de74f067081bbd64a55443bad1c71e1b5a5b448f2359bf2fe06f5ed7c07e2e4a9101843b01c823c30b6afc11f5bfaf724
+  languageName: node
+  linkType: hard
+
+"jsesc@npm:~3.1.0":
+  version: 3.1.0
+  resolution: "jsesc@npm:3.1.0"
+  bin:
+    jsesc: bin/jsesc
+  checksum: 10/20bd37a142eca5d1794f354db8f1c9aeb54d85e1f5c247b371de05d23a9751ecd7bd3a9c4fc5298ea6fa09a100dafb4190fa5c98c6610b75952c3487f3ce7967
   languageName: node
   linkType: hard
 
@@ -17847,6 +18956,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"obug@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "obug@npm:3.0.0"
+  checksum: 10/34da05e0d4d517401bbeb99909b63a944b877b4c7736af84f49cd17fc9b50b2d04bffd85de5a1d183c8c55151b644464b58fb680da35acc67e569babf7f2a796
+  languageName: node
+  linkType: hard
+
 "on-finished@npm:2.4.1, on-finished@npm:^2.4.1":
   version: 2.4.1
   resolution: "on-finished@npm:2.4.1"
@@ -19799,10 +20915,26 @@ __metadata:
   languageName: node
   linkType: hard
 
+"regenerate-unicode-properties@npm:^10.3.0":
+  version: 10.3.0
+  resolution: "regenerate-unicode-properties@npm:10.3.0"
+  dependencies:
+    regenerate: "npm:^1.4.2"
+  checksum: 10/15d9c4a2e640b3ff05d44ba67a4c07cae8dcdfa3c6c1c2ff979f6c68161aa36bb61608a642c5c9c678ff70593c9e0b7573f84aef1f0e9c33f08c567d3708695a
+  languageName: node
+  linkType: hard
+
 "regenerate@npm:^1.4.2":
   version: 1.4.2
   resolution: "regenerate@npm:1.4.2"
   checksum: 10/dc6c95ae4b3ba6adbd7687cafac260eee4640318c7a95239d5ce847d9b9263979758389e862fe9c93d633b5792ea4ada5708df75885dc5aa05a309fa18140a87
+  languageName: node
+  linkType: hard
+
+"regenerate@npm:^1.5.0":
+  version: 1.5.0
+  resolution: "regenerate@npm:1.5.0"
+  checksum: 10/f868568154ded35f005d64da3305e145ad479daa8eb3fad581c08ff0c367fd2b53413938cfdb42e86e89e9f8266dfbc867a8578a4fe15aa140a2f1a0d74eea51
   languageName: node
   linkType: hard
 
@@ -19868,6 +21000,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"regexpu-core@npm:^6.5.4":
+  version: 6.5.5
+  resolution: "regexpu-core@npm:6.5.5"
+  dependencies:
+    regenerate: "npm:^1.5.0"
+    regenerate-unicode-properties: "npm:^10.3.0"
+    regjsgen: "npm:^0.8.0"
+    regjsparser: "npm:^1.0.1"
+    unicode-match-property-ecmascript: "npm:^2.0.0"
+    unicode-match-property-value-ecmascript: "npm:^2.2.1"
+  checksum: 10/86f5b2215f803f538988380ec712e6209684eb668ff6456fc3555f574affdf8d109ddabf3d32b5c8ba62065f73209451958b7e7b713d763a6c1f4173b7c99d7c
+  languageName: node
+  linkType: hard
+
 "registry-auth-token@npm:^5.0.1":
   version: 5.1.0
   resolution: "registry-auth-token@npm:5.1.0"
@@ -19912,6 +21058,17 @@ __metadata:
   bin:
     regjsparser: bin/parser
   checksum: 10/be7757ef76e1db10bf6996001d1021048b5fb12f5cb470a99b8cf7f3ff943f0f0e2291c0dcdbb418b458ddc4ac10e48680a822b69ef487a0284c8b6b77beddc3
+  languageName: node
+  linkType: hard
+
+"regjsparser@npm:^1.0.1":
+  version: 1.0.1
+  resolution: "regjsparser@npm:1.0.1"
+  dependencies:
+    jsesc: "npm:~3.1.0"
+  bin:
+    regjsparser: bin/parser
+  checksum: 10/033b5d520d4cd56b19475f6cb4fc386838df6fc0b94c246e4107b2cdd627202e5add2bae82029bf068b8557e07c6ab74dc1eb2ea323352c697a9e415be18f3d7
   languageName: node
   linkType: hard
 
@@ -21877,6 +23034,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"unicode-match-property-value-ecmascript@npm:^2.2.1":
+  version: 2.2.1
+  resolution: "unicode-match-property-value-ecmascript@npm:2.2.1"
+  checksum: 10/a42bebebab4c82ea6d8363e487b1fb862f82d1b54af1b67eb3fef43672939b685780f092c4f235266b90225863afa1258d57e7be3578d8986a08d8fc309aabe1
+  languageName: node
+  linkType: hard
+
 "unicode-property-aliases-ecmascript@npm:^2.0.0":
   version: 2.1.0
   resolution: "unicode-property-aliases-ecmascript@npm:2.1.0"
@@ -22284,6 +23448,13 @@ __metadata:
   version: 1.1.2
   resolution: "vary@npm:1.1.2"
   checksum: 10/31389debef15a480849b8331b220782230b9815a8e0dbb7b9a8369559aed2e9a7800cd904d4371ea74f4c3527db456dc8e7ac5befce5f0d289014dbdf47b2242
+  languageName: node
+  linkType: hard
+
+"verkit@npm:^0.5.0":
+  version: 0.5.0
+  resolution: "verkit@npm:0.5.0"
+  checksum: 10/82efcb8da3d8e20d8745a51ab6500046651297ff6446ea83ca83ee4d1f610347a4d4553adf9c74d483814ad6752e3eec8250313c32912f853ea34fd31203dbec
   languageName: node
   linkType: hard
 

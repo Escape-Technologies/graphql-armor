@@ -284,6 +284,46 @@ describe('costLimitPlugin', () => {
     ]);
   });
 
+  describe('repeated fragment spreads', () => {
+    const costOf = async (flattenFragments: boolean, query: string) => {
+      const testkit = createTestkit(
+        [
+          costLimitPlugin({
+            maxCost: 0,
+            objectCost: 0.5,
+            scalarCost: 2,
+            depthCostFactor: 1.5,
+            flattenFragments,
+            ignoreIntrospection: true,
+          }),
+        ],
+        schema,
+      );
+      const result = await testkit.execute(query);
+      assertSingleExecutionValue(result);
+      const match = result.errors?.[0]?.message.match(/found ([\d.]+)\./);
+      return Number(match?.[1]);
+    };
+
+    const single = `query { ...F } fragment F on Query { __typename }`;
+    const repeated = `query { ...F ...F } fragment F on Query { __typename }`;
+
+    it('should cost a repeated spread like the first one when flattening fragments', async () => {
+      const once = await costOf(true, single);
+      const twice = await costOf(true, repeated);
+      expect(once).toBe(5.5);
+      expect(twice).toBe(once * 2);
+      expect(twice).toBe(11);
+    });
+
+    it('should apply depthCostFactor consistently to repeated spreads when not flattening', async () => {
+      const once = await costOf(false, single);
+      const twice = await costOf(false, repeated);
+      expect(once).toBe(7.25);
+      expect(twice).toBe(once * 2);
+    });
+  });
+
   it('should not crash on recursive fragment', async () => {
     const testkit = createTestkit(
       [

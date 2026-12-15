@@ -6,7 +6,7 @@
  */
 import React from 'react';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import {translate} from '@docusaurus/Translate';
+import { translate } from '@docusaurus/Translate';
 import IconHome from '@theme/Icon/Home';
 import styles from './styles.module.css';
 // Ejected from @docusaurus/theme-classic. The home of the docs is the
@@ -14,7 +14,7 @@ import styles from './styles.module.css';
 // the base URL without its trailing slash, with a plain anchor so neither
 // trailingSlash: true nor the client router rewrites it.
 export default function HomeBreadcrumbItem() {
-  const {siteConfig} = useDocusaurusContext();
+  const { siteConfig } = useDocusaurusContext();
   const homeHref = siteConfig.baseUrl.replace(/\/+$/, '') || '/';
   return (
     <li className="breadcrumbs__item">
@@ -25,7 +25,8 @@ export default function HomeBreadcrumbItem() {
           description: 'The ARIA label for the home page in the breadcrumbs',
         })}
         className="breadcrumbs__link"
-        href={homeHref}>
+        href={homeHref}
+      >
         <IconHome className={styles.breadcrumbHomeIcon} />
       </a>
     </li>

@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import { createRequire } from 'node:module';
+import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
@@ -13,7 +15,58 @@ const {
   breadcrumbList,
   docsSitemapItems,
 } = require('../src/seo/contract.js');
+const { ensureFullHistory } = require('../src/seo/git-meta.js');
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+function git(cwd, args, date) {
+  return execFileSync('git', args, {
+    cwd,
+    encoding: 'utf8',
+    env: {
+      ...process.env,
+      GIT_AUTHOR_NAME: 'Armor Seo',
+      GIT_AUTHOR_EMAIL: 'armor-seo@example.com',
+      GIT_COMMITTER_NAME: 'Armor Seo',
+      GIT_COMMITTER_EMAIL: 'armor-seo@example.com',
+      ...(date ? { GIT_AUTHOR_DATE: date, GIT_COMMITTER_DATE: date } : {}),
+    },
+  });
+}
+
+test('a shallow clone is deepened before the docs plugin reads file dates', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'ANT-2744-armor-seo-'));
+  try {
+    const source = path.join(root, 'source');
+    const pageDir = path.join(source, 'services', 'docs', 'docs');
+    fs.mkdirSync(pageDir, { recursive: true });
+    git(source, ['init', '-b', 'main']);
+    fs.writeFileSync(path.join(pageDir, 'old.md'), 'old\n');
+    git(source, ['add', 'services/docs/docs/old.md']);
+    git(source, ['commit', '-m', 'old'], '2020-01-15T00:00:00Z');
+    fs.writeFileSync(path.join(pageDir, 'new.md'), 'new\n');
+    git(source, ['add', 'services/docs/docs/new.md']);
+    git(source, ['commit', '-m', 'new'], '2024-06-01T00:00:00Z');
+    const fileDate = git(source, ['log', '-1', '--format=%ct', '--', 'services/docs/docs/old.md']).trim();
+    // Full history, and no remote: this must not fetch.
+    ensureFullHistory(source);
+    assert.equal(git(source, ['rev-parse', '--is-shallow-repository']).trim(), 'false');
+
+    const shallow = path.join(root, 'shallow');
+    git(root, ['clone', '--depth', '1', `file://${source}`, 'shallow']);
+    // Config load runs from services/docs. Docusaurus logs the file from its own directory.
+    const nested = path.join(shallow, 'services', 'docs');
+    const fileDir = path.join(nested, 'docs');
+    assert.equal(fs.existsSync(path.join(fileDir, 'old.md')), true);
+    assert.equal(git(nested, ['rev-parse', '--is-shallow-repository']).trim(), 'true');
+    assert.notEqual(git(fileDir, ['log', '--max-count=1', '--format=%ct', '--', 'old.md']).trim(), fileDate);
+
+    ensureFullHistory(nested);
+    assert.equal(git(nested, ['rev-parse', '--is-shallow-repository']).trim(), 'false');
+    assert.equal(git(fileDir, ['log', '--max-count=1', '--format=%ct', '--', 'old.md']).trim(), fileDate);
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
 
 test('TechArticle refers to both entities and dates the update the page shows', () => {
   const node = articleNode({
@@ -104,7 +157,7 @@ test('the docs build serves the sitemap and the article head', () => {
     assert.notEqual(loc, 'https://escape.tech/graphql-armor/docs/');
   }
   for (const day of lastmods) assert.match(day, /^\d{4}-\d{2}-\d{2}$/);
-  assert.ok(locs.includes('https://escape.tech/graphql-armor/docs/getting-started/'));
+  assert.ok(locs.some((loc) => loc === 'https://escape.tech/graphql-armor/docs/getting-started/'));
 
   const html = fs.readFileSync(pagePath, 'utf8');
   assert.match(html, /<meta name="build-sha" content="[0-9a-f]{40}">/);

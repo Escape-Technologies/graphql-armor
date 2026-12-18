@@ -4,7 +4,10 @@
 const lightCodeTheme = require('prism-react-renderer').themes.github;
 const darkCodeTheme = require('prism-react-renderer').themes.dracula;
 const { docsSitemapItems } = require('./src/seo/contract');
-const { buildSha, headCommitDay } = require('./src/seo/git-meta');
+const { buildSha, ensureFullHistory, headCommitDay } = require('./src/seo/git-meta');
+
+// Before the docs plugin reads git. A shallow checkout has no per-file dates.
+ensureFullHistory();
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {

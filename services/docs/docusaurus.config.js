@@ -3,6 +3,8 @@
 
 const lightCodeTheme = require('prism-react-renderer').themes.github;
 const darkCodeTheme = require('prism-react-renderer').themes.dracula;
+const { docsSitemapItems } = require('./src/seo/contract');
+const { buildSha, headCommitDay } = require('./src/seo/git-meta');
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -28,6 +30,17 @@ const config = {
     locales: ['en'],
   },
 
+  // The commit this deployment was built from. The docs have no other immutable id.
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'build-sha',
+        content: buildSha(),
+      },
+    },
+  ],
+
   presets: [
     [
       'classic',
@@ -38,6 +51,8 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl: 'https://github.com/Escape-Technologies/graphql-armor/blob/main/services/docs/',
+          // The line shows the same UTC day TechArticle.dateModified writes.
+          showLastUpdateTime: true,
         },
         blog: {
           showReadingTime: true,
@@ -48,6 +63,13 @@ const config = {
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
+        sitemap: {
+          lastmod: 'date',
+          // Served at /graphql-armor/docs/sitemap.xml (baseUrl + this path).
+          filename: 'docs/sitemap.xml',
+          createSitemapItems: async (params) =>
+            docsSitemapItems(await params.defaultCreateSitemapItems(params), headCommitDay()),
+        },
       },
     ],
   ],
@@ -55,6 +77,8 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     {
+      // Share image: static/img/banner.png, 2560 px wide.
+      image: 'img/banner.png',
       navbar: {
         title: 'GraphQL Armor',
         logo: {
